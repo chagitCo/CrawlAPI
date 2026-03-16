@@ -1,0 +1,6 @@
+@CrawlApi_HostAddress = http://localhost:5264
+
+GET {{CrawlApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
